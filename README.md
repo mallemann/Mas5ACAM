@@ -1,3 +1,5 @@
+🇩🇪 **Deutsch** | 🇬🇧 [English](README.en.md)
+
 # Mas5ACAM – 5-Achsen-CAM für X, Y, Z, A, C (Tisch-Tisch)
 
 Windows-Desktop-Anwendung (C# / .NET 10, WinForms), die aus einem 3D-Modell einen
