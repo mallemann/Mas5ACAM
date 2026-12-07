@@ -613,7 +613,8 @@ Geprüft werden unter anderem:
 | Haken *Eilgänge* aus: Bild ändert sich | 9204 Bildpunkte |
 | dabei bleibt die blaue Schnittbahn stehen | 1233 → 1227 Bildpunkte |
 
-Die letzte Zeile der Tabelle ist die aussagekräftigste: dort wird die Satzmitte so
+Die aussagekräftigste Zeile der Tabelle ist die Flächenabweichung bei linearer
+Satzinterpolation: dort wird die Satzmitte so
 nachgerechnet, wie die Steuerung sie bei linearer Interpolation aller fünf Achsen
 wirklich anfährt, und gegen die Sollfläche gemessen. Die 0,011 mm sind der
 Facettenfehler des STL-Modells selbst – die Bahn ist also so genau, wie das Modell
