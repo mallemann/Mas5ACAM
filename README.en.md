@@ -682,3 +682,7 @@ Honestly, what the app **cannot** do:
 
 The folder `doc\` also contains a finished sample program
 (`beispiel_kugel_5achs.nc`, G93, complete blocks) and the sample model as STL.
+
+## 12. License
+
+[MIT](LICENSE.txt) – Copyright (c) 2026 Martin Allemann

@@ -679,3 +679,7 @@ Ehrlich gesagt, was die App **nicht** kann:
 
 Im Ordner `doc\` liegen ausserdem ein fertiges Beispielprogramm
 (`beispiel_kugel_5achs.nc`, G93, vollstaendige Saetze) und das Beispielmodell als STL.
+
+## 12. Lizenz
+
+[MIT](LICENSE.txt) – Copyright (c) 2026 Martin Allemann
